@@ -27,7 +27,7 @@ With a PhD in Statistics and six years of postdoctoral research experience, I co
 
 - **Deep Learning & Computer Vision** — CNN architectures, transfer learning, image analysis and model evaluation.
 - **Generative Modelling** — GANs, VAEs and synthetic tabular data generation.
-- **Scientific Machine Learning** — Deep learning for scientific imaging, inverse problems and time-series modelling.
+- **Scientific Machine Learning** — Deep learning for scientific imaging, inverse problems, time-series and differential-equation modelling.
 - **Statistical Learning & Model Evaluation** — Statistical inference, uncertainty quantification and rigorous empirical evaluation.
 - **Quantum Machine Learning** — An emerging interest 🌱; exploring quantum computing and its potential applications to machine learning.
 
@@ -39,7 +39,7 @@ With a PhD in Statistics and six years of postdoctoral research experience, I co
 ## Selected Publications
 
 - [Deep learning reduces data requirements and enables real-time measurements in imaging fluorescence correlation spectroscopy](https://doi.org/10.1016/j.bpj.2023.11.3403) — *Biophysical Journal* (2024; cover article).
-- [PICProp: Physics-Informed Confidence Propagation for Uncertainty Quantification](https://proceedings.neurips.cc/paper_files/paper/2023/hash/6c0bd12f39c0f5b7d6a2d2b0c2d2c9f5-Abstract-Conference.html) — NeurIPS (2023).
+- [PICProp: Physics-Informed Confidence Propagation for Uncertainty Quantification](https://proceedings.neurips.cc/paper_files/paper/2023/file/68730224bbf35ffac7a4fbf9b1ea4bfe-Paper-Conference.pdf) — NeurIPS (2023).
 - [Model identification for ARMA time series through convolutional neural networks](https://doi.org/10.1016/j.dss.2021.113544) — *Decision Support Systems* (2021).
 - [Simultaneous spatiotemporal super-resolution and multi-parametric fluorescence microscopy](https://doi.org/10.1038/s41467-021-22002-9) — *Nature Communications* (2021).
 
