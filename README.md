@@ -39,7 +39,8 @@ With a PhD in Statistics and six years of postdoctoral research experience, I co
 ## Selected Publications
 
 - [Deep learning reduces data requirements and enables real-time measurements in imaging fluorescence correlation spectroscopy](https://doi.org/10.1016/j.bpj.2023.11.3403) — *Biophysical Journal* (2024; cover article).
-- [PICProp: Physics-Informed Confidence Propagation for Uncertainty Quantification](https://proceedings.neurips.cc/paper_files/paper/2023/file/68730224bbf35ffac7a4fbf9b1ea4bfe-Paper-Conference.pdf) — NeurIPS (2023).
+- [PICProp: Physics-Informed Confidence Propagation for Uncertainty Quantification](https://proceedings.neurips.cc/paper_files/paper/2023/file/68730224bbf35ffac7a4fbf9b1ea4bfe-Paper-Conference.pdf) — *NeurIPS* (2023).
+- [MixupE: Understanding and Improving Mixup from Directional Derivative Perspective](https://proceedings.mlr.press/v216/zou23a/zou23a.pdf) - *UAI* (2023; Best Student Paper Award).
 - [Model identification for ARMA time series through convolutional neural networks](https://doi.org/10.1016/j.dss.2021.113544) — *Decision Support Systems* (2021).
 - [Simultaneous spatiotemporal super-resolution and multi-parametric fluorescence microscopy](https://doi.org/10.1038/s41467-021-22002-9) — *Nature Communications* (2021).
 
